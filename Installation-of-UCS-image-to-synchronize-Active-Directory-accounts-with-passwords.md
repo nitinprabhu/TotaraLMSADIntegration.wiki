@@ -1,0 +1,3 @@
+1.We will need an ISO image of UCS which we need to get it from Univention by ordering a subscription of UCS server with the license file.
+2.Once we get the image we will need to upload it to Data store of SDH so that it can uploaded later while creating a VM using vshpere client.
+3.Launch the vsphere client(thick client since you will need access to VM console to deploy UCS image) and create a new virtual machine on any of the available host.
